@@ -58,7 +58,7 @@ pip install 'agentx-harness==1.0.15'
 Set the endpoint details, then run once per concurrency level:
 
 ```bash
-export URL="https://<endpoint-host>"
+export URL="https://<endpoint-host>"      # without /v1: the client adds it
 export OPENAI_API_KEY="<api-key>"
 export MODEL="<served-model-name>"
 export TOKENIZER="<hugging-face-tokenizer-id>"
