@@ -109,9 +109,12 @@ published on Hugging Face.
 
 ## Licence
 
-- Dataset: derived from CC-BY-4.0 sources. Attribution is required. See
-  [ATTRIBUTION.md](ATTRIBUTION.md).
-- Scripts (`to_aiperf.py` and the scripts in the zip): Apache License 2.0. See [LICENSE](LICENSE).
+- **Data** (the sessions in the zip: `data/` and `agentx/`): CC BY 4.0, the licence of its
+  sources (Nebius SWE-rebench and NVIDIA SWE-Hero OpenHands trajectories). See
+  [LICENSE-DATA](LICENSE-DATA). Credit the sources when you share the data; sources and
+  citations are in [ATTRIBUTION.md](ATTRIBUTION.md).
+- **Scripts only** (`to_aiperf.py` and the scripts in the zip): Apache License 2.0. See
+  [LICENSE](LICENSE). The Apache licence does not cover the data.
 - The SambaNova name and logo are trademarks of SambaNova Systems, Inc. and are not covered by
   either licence.
 

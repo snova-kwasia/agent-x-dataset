@@ -54,3 +54,39 @@ of `semianalysisai/cc-traces-weka-062126` (SemiAnalysis, Apache-2.0,
 https://huggingface.co/datasets/semianalysisai/cc-traces-weka-062126). Only
 these summary statistics are included, no trace content. `export_agentx.py`
 uses them to set reply lengths and pacing in `agentx/`.
+
+## Licence of the data
+
+The trajectories in `data/` (and the AgentX traces in `agentx/` derived from them)
+are shared under CC BY 4.0, the licence of both sources. The full licence text is
+in [LICENSE-DATA](LICENSE-DATA); see also https://creativecommons.org/licenses/by/4.0/.
+The Apache-2.0 [LICENSE](LICENSE) covers the scripts only, not the data.
+
+## Citations
+
+As requested by the sources:
+
+Nebius SWE-rebench OpenHands trajectories:
+
+```bibtex
+@article{trofimova2025openhandstrajs,
+  title={OpenHands Trajectories with Qwen3-Coder-480B-A35B-Instruct},
+  author={Trofimova, Maria and Shevtsov, Anton and Ibragim, Badertdinov and Pyaev, Konstantin and Karasik, Simon and Golubev, Alexander},
+  year={2025},
+  journal={Nebius blog}
+}
+```
+
+NVIDIA SWE-Hero OpenHands trajectories:
+
+```bibtex
+@article{ahmad2026swezerotohero,
+  title={From SWE-ZERO to SWE-HERO: Execution-free to Execution-based Fine-tuning for Software Engineering Agents},
+  author={Nikolai Ludwig, Wasi Uddin Ahmad, Somshubra Majumdar, Boris Ginsburg},
+  year={2026},
+  eprint={2604.01496},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2604.01496}
+}
+```
